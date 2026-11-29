@@ -1,16 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Phrourios Labs">
-  <defs><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0 L0 0 L0 64" fill="none" stroke="#2D3135" stroke-width="1" opacity="0.45"/></pattern></defs>
+  <defs><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0 L0 0 L0 64" fill="none" stroke="#2D3135" stroke-width="1" opacity="0.35"/></pattern></defs>
   <rect width="1280" height="320" fill="#0D1013"/><rect width="1280" height="320" fill="url(#grid)"/>
   <line x1="0" y1="48" x2="1280" y2="48" stroke="#2D3135"/><line x1="0" y1="264" x2="1280" y2="264" stroke="#2D3135"/>
-  <text x="56" y="32" fill="#9DA2A8" font-family="'Atkinson Hyperlegible Mono', 'JetBrains Mono', monospace" font-size="11" letter-spacing="2">PHROURIOS / RESEARCH DIVISION</text>
-  <text x="1224" y="32" text-anchor="end" fill="#9DA2A8" font-family="'Atkinson Hyperlegible Mono', 'JetBrains Mono', monospace" font-size="11" letter-spacing="2">LABS.PHROURIOS.COM</text>
-  <g transform="translate(56,88) scale(0.140625)"><path d="M0,0 L327.68,0 L327.68,122.88 L122.88,122.88 L122.88,327.68 L0,327.68 Z M1024,0 L696.32,0 L696.32,122.88 L901.12,122.88 L901.12,327.68 L1024,327.68 Z M0,1024 L327.68,1024 L327.68,901.12 L122.88,901.12 L122.88,696.32 L0,696.32 Z M1024,1024 L696.32,1024 L696.32,901.12 L901.12,901.12 L901.12,696.32 L1024,696.32 Z" fill="#ECEFF2"/><rect x="368.64" y="368.64" width="286.72" height="286.72" fill="none" stroke="#F7B83D" stroke-width="61.44"/><rect x="471.04" y="471.04" width="81.92" height="81.92" fill="#F7B83D"/></g>
-  <line x1="232" y1="88" x2="232" y2="232" stroke="#2D3135"/>
-  <text x="264" y="150" fill="#ECEFF2" font-family="'Host Grotesk', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="58" font-weight="600" letter-spacing="-1.2">Phrourios Labs</text>
-  <text x="264" y="196" fill="#9DA2A8" font-family="'Host Grotesk', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="24">A research lab for discovery. Measured before it is built.</text>
-  <g font-family="'Atkinson Hyperlegible Mono', 'JetBrains Mono', monospace" font-size="13" fill="#9DA2A8">
-    <rect x="264" y="216" width="58" height="4" fill="#6EBCFC"/><rect x="326" y="216" width="58" height="4" fill="#6EBCFC"/><rect x="388" y="216" width="58" height="4" fill="#F7B83D"/><rect x="450" y="216" width="58" height="4" fill="#2D3135"/><rect x="512" y="216" width="58" height="4" fill="#2D3135"/>
-    <text x="264" y="240">G0</text><text x="326" y="240">G1</text><text x="388" y="240" fill="#F7B83D">G2</text><text x="450" y="240">G3</text><text x="512" y="240">G4</text>
-  </g>
-  <text x="56" y="296" fill="#9DA2A8" font-family="'Atkinson Hyperlegible Mono', 'JetBrains Mono', monospace" font-size="11" letter-spacing="2">A DIVISION OF PHROURIOS SECURITY</text>
+  <text x="56" y="32" fill="#9DA2A8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">PHROURIOS / RESEARCH DIVISION</text>
+  <text x="1224" y="32" text-anchor="end" fill="#9DA2A8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">PHROURIOS LABS</text>
+  <g transform="translate(56,88) scale(0.1015625)"><path d="M0,0 L327.68,0 L327.68,122.88 L122.88,122.88 L122.88,327.68 L0,327.68 Z M1024,0 L696.32,0 L696.32,122.88 L901.12,122.88 L901.12,327.68 L1024,327.68 Z M0,1024 L327.68,1024 L327.68,901.12 L122.88,901.12 L122.88,696.32 L0,696.32 Z M1024,1024 L696.32,1024 L696.32,901.12 L901.12,901.12 L901.12,696.32 L1024,696.32 Z" fill="#ECEFF2"/><rect x="368.64" y="368.64" width="286.72" height="286.72" fill="none" stroke="#F7B83D" stroke-width="61.44"/><rect x="471.04" y="471.04" width="81.92" height="81.92" fill="#F7B83D"/></g>
+  <line x1="192" y1="88" x2="192" y2="232" stroke="#2D3135"/>
+  <text x="224" y="148" fill="#ECEFF2" font-family="Archivo, Inter, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="2">PHROURIOS</text><text x="226" y="188" fill="#F7B83D" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="9">LABS</text>
+  <text x="226" y="228" fill="#ECEFF2" font-family="Inter, Arial, sans-serif" font-size="20">A research lab for discovery. Measured before it is built.</text>
+  <text x="56" y="292" fill="#9DA2A8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">A DIVISION OF PHROURIOS SECURITY</text>
+  <text x="1224" y="292" text-anchor="end" fill="#9DA2A8" font-family="'JetBrains Mono', 'IBM Plex Mono', monospace" font-size="10" letter-spacing="2.2">LABS.PHROURIOS.COM</text>
 </svg>
