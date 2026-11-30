@@ -13,6 +13,10 @@ Phrourios Labs is the research division of Phrourios Security. We take advanced,
 ideas from fiction toward measured reality. No topic is excluded in advance. Every idea has to
 earn its next step with a measurement.
 
+We build where three skills meet: AI and large language models, the systems and hardware we run
+ourselves, and the security practice of Phrourios. A language model may propose, rank or explain.
+A tested rule decides anything that touches a machine, a person or a network.
+
 ## How a project moves
 
 | Gate | Artifact | Passes when |
