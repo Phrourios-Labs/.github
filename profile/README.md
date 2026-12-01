@@ -17,6 +17,13 @@ We build where three skills meet: AI and large language models, the systems and 
 ourselves, and the security practice of Phrourios. A language model may propose, rank or explain.
 A tested rule decides anything that touches a machine, a person or a network.
 
+Our lead line is **AI model systems**: safe open-weight models a smaller organization can run on
+sensitive cyber data (breach records, malware analysis, remediation of live exposure). One project
+carries each check. ASYLON-SERVE holds the model offline and checks its egress. ASYLON-GATE decides
+what licence and data may enter a training mix. ASYLON-EVAL shows what a fine-tune did to a
+measured behaviour. ASYLON turns a build and its evidence into one publish-or-block answer. We
+publish the gates and the measurements first; weights come after a build earns them.
+
 ## How a project moves
 
 | Gate | Artifact | Passes when |
