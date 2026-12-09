@@ -39,6 +39,23 @@ a mechanical stop, and every autonomous agent has a kill switch that does not de
 The current projects are listed on [labs.phrourios.com](https://labs.phrourios.com/projects/).
 Repositories in this organization stay private until a project passes its gate and is published.
 
+## Model releases
+
+We also publish open-weight models on [Hugging Face](https://huggingface.co/Phrourios). Every release
+is a re-quantization built with our own importance matrix: we measure a domain corpus with
+`llama-imatrix`, then spend precision on the tensors that carry behavior. No training, no merges and
+no weight edits beyond the parent model's. The calibration mix, the per-tensor precision policy, the
+measured sizes and the eval runs are printed in the model card, so a tier can be rebuilt with stock
+[llama.cpp](https://github.com/ggml-org/llama.cpp).
+
+| release | tiers | parent | card |
+| --- | --- | --- | --- |
+| Qwen4-35B-A3B-Blackweave | Q6_K, Q4_K_M, IQ2_M, IQ1_M | `sergiogmn/Qwen4-35B-A3B-Cyber` | [model card](https://huggingface.co/Phrourios/Qwen4-35B-A3B-Blackweave) |
+
+Downloads need a logged-in Hugging Face account; access requests approve by themselves. Weight files
+carry the parent model's license (Apache-2.0 above). Recipes, tools and research notes are
+AGPL-3.0-or-later and reach this organization through the same gates as everything else.
+
 ## Contact
 
 - Web: [labs.phrourios.com](https://labs.phrourios.com/)
